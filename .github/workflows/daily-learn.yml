@@ -1,0 +1,43 @@
+name: Daily Cloud AI Learning
+
+on:
+  schedule:
+    # 每天 UTC 01:00（北京时间 09:00）自动在云端运行学习与知识库更新
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  models: read
+
+jobs:
+  learn-and-evolve:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout knowledge repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run cloud learning & distillation script
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GH_MODEL: openai/gpt-4.1-mini
+          GEMINI_MODEL: gemini-2.5-flash
+        run: python3 scripts/daily_learn.py
+
+      - name: Commit and push updated knowledge base
+        run: |
+          git config user.name "ai-reasoning-evolution[bot]"
+          git config user.email "ai-reasoning-evolution[bot]@users.noreply.github.com"
+          git add knowledge/ state/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(learn): daily cloud distillation $(date -u +'%Y-%m-%d')"
+            git push
+          fi
