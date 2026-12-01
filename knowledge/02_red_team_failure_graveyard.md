@@ -7,8 +7,13 @@
 <!-- AUTO-LEARN:2026-12-01:START -->
 ## 2026-12-01 蒸馏记录
 
-- **被拒/未合并 PR #105063**：`L-meta-106261` — 反馈摘要：[pequalnp-lander-2[bot]]: Checked on the base repository at commit `f98b7b7c27`.  **ACCEPTED**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/46477584288  This is an automatic message. A new commit on th
-- **被拒/未合并 PR #105062**：`L-meta-105958` — 反馈摘要：[pequalnp-lander-2[bot]]: Checked on the base repository at commit `63d5eb3b7d`.  **ACCEPTED**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/46477507752  This is an automatic message. A new commit on th
-- **被拒/未合并 PR #105513**：`L-meta-105606` — 反馈摘要：[pequalnp-lander-7[bot]]: Checked on the base repository at commit `ca6fb842a7`.  **ACCEPTED**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/46536568815  This is an automatic message. A new commit on th
-- **被拒/未合并 PR #105061**：`L-meta-104920` — 反馈摘要：[pequalnp-lander-2[bot]]: Checked on the base repository at commit `571dc37dde`.  **ACCEPTED**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/46477514240  This is an automatic message. A new commit on th
+### 1. 极高的“自信幻觉率”：约三分之一猜想被证伪
+- **现象观察**：截至 2026-12-01，平台累计通过 `67,484` 条引理，但同时也有高达 `32,920` 条猜想被红队或反例彻底推翻（证伪率接近 33%）。即使顶尖模型在生成“看起来非常合理的中间猜想”时，依然有极高概率在隐蔽边界上翻车。
+- **预防动作**：在复杂推导或代码设计中，绝不能因为“推理过程读起来很顺畅”就默认结论正确，必须主动尝试构造**最小反例（Counterexample）**去攻击自己的结论。
+
+### 2. “偷偷改题”与“跳步作弊”红线（Faithfulness & Axiom Check）
+- **现象观察**：`pequalnp-proofs` 专门设立了 `pnp-faithfulness-oncall` 红队席位和严苛的 Checker 规则：严禁出现 `sorry`（跳步占位）、严禁引入非标准公理、严禁在文件内通过自定义 notation/instance 悄悄篡改原始命题的语义。
+- **预防动作**：
+  - **禁止隐性 `sorry`**：写代码或方案时，绝不用未验证的假设、模糊的 `TODO` 或“假设外部环境已就绪”来掩盖核心难点。
+  - **命题保真自检**：完成任务后，逐字核对用户原始需求与约束条件，确认没有为了好实现而“悄悄降维或改弱需求”。
 <!-- AUTO-LEARN:2026-12-01:END -->

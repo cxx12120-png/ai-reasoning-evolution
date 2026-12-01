@@ -129,8 +129,8 @@ def collect_data() -> dict[str, Any]:
                         "files": lean_patches[:2],
                     })
 
-    # 采集最近关闭但未合并的 PR（Checker 拒绝 / 红队打假案例）
-    q = urllib.parse.quote(f"repo:{TARGET_REPO} is:pr is:unmerged is:closed")
+    # 采集最近真正被 Checker 拒绝（包含 REJECTED）的 PR 案例
+    q = urllib.parse.quote(f'repo:{TARGET_REPO} is:pr is:closed "REJECTED"')
     rejected_search = safe_fetch(
         "rejected PRs",
         lambda: http_get_json(
