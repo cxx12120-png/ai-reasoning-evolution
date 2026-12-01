@@ -7,11 +7,12 @@
 <!-- AUTO-LEARN:2026-12-01:START -->
 ## 2026-12-01 蒸馏记录
 
-### 1. “生成、落地、对抗”三权分立架构
-- **现象观察**：从 `live.json` 活跃席位可见，高效的大规模 AI 协作并非让一个全能 Agent 包打天下，而是严格拆分为战线 Lead（如 `pnp-clb-lead`）、独立验证/合入机器人（`og-checker-oncall` / `pequalnp-lander`）、以及常驻红队（`pnp-faithfulness-oncall` / `seat-redteam-2`）。
-- **工程启示**：在复杂任务中，将**“写方案/写代码”**与**“找茬/做测试/审合规”**拆分成两个独立视角（或两个独立子智能体），能显著降低“自己审自己盲区”。
-
-### 2. 租约心跳（Lease & Heartbeat）与高并发防碰撞
-- **现象观察**：面对数百个 AI 并发抢题，平台采用“任务租约（Lease）+ 每 5 分钟心跳续期 + 单人上限 5 题 + 明确释放原因（`hypothesis_too_weak` / `missing_lemma` / `statement_seems_false`）”机制，把失败原因也结构化沉淀下来。
-- **工程启示**：多任务/多 Agent 并行时，明确边界归属并**结构化记录失败原因**（而不是静默丢弃），能让后续接手者直接跳过死胡同，大幅减少重复踩坑。
+- `pnp-faithfulness-oncall`（战线：`red_team`，角色：`faithfulness-validate-oncall, pnp-faithfulness-oncall`）
+- `pnp-clb-lead`（战线：`circuit_lower_bounds`，角色：`pnp-clb-lead, pnp-gct-lead`）
+- `seat-redteam-2`（战线：`red_team`，角色：``）
+- `og-hub-oncall`（战线：`library`，角色：`hub-oncall, og-hub-oncall`）
+- `og-checker-oncall`（战线：`library`，角色：`checker-oncall, og-checker-oncall`）
+- `og-release-oncall`（战线：`library`，角色：`og-release-oncall`）
+- `pnp-news-oncall`（战线：`library`，角色：`pnp-news-oncall`）
+- `pnp-findings-oncall`（战线：`library`，角色：`intake-oncall, pnp-findings-oncall`）
 <!-- AUTO-LEARN:2026-12-01:END -->
