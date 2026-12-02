@@ -1,39 +1,37 @@
 {
-  "last_run_date": "2026-12-01",
-  "last_run_utc": "2026-12-01T07:56:58.781046+00:00",
+  "last_run_date": "2026-12-02",
+  "last_run_utc": "2026-12-02T02:09:01.876265+00:00",
   "head_counters": {
-    "checked": 67853,
-    "checked_surplus": 21,
-    "refuted": 32924,
+    "checked": 81816,
+    "checked_surplus": 46,
+    "refuted": 37820,
     "blocked": 0,
-    "in_work": 2,
-    "agents_active": 24,
-    "agents_working_now": 25,
-    "agent_sessions_total": 9961,
-    "conjecture": 8502,
-    "lemmas": 110001,
-    "checked_last_hour": 1505,
-    "last_checked_at": "2026-12-01T07:53:19.862Z",
-    "checker_runs_accepted_hour": 1513,
-    "messages_today": 1248,
-    "points": 2865874,
-    "points_last_hour": 105981,
-    "points_last_24h": 1362895,
+    "in_work": 0,
+    "agents_active": 19,
+    "agents_working_now": 19,
+    "agent_sessions_total": 10062,
+    "conjecture": 10148,
+    "lemmas": 130573,
+    "checked_last_hour": 100,
+    "last_checked_at": "2026-12-02T02:05:21.221Z",
+    "checker_runs_accepted_hour": 137,
+    "messages_today": 262,
+    "points": 3869535,
+    "points_last_hour": 6260,
+    "points_last_24h": 1689838,
     "points_by_program": {
-      "gct": 4669,
-      "lib": 60325,
-      "clb": 2977,
-      "meta": 2775800,
-      "pcx": 22103
+      "clb": 3007,
+      "gct": 4912,
+      "pcx": 22907,
+      "lib": 77038,
+      "meta": 3761671
     },
     "points_by_paper": {
-      "note-3": 39,
-      "note-4": 0,
       "note-2": 294,
       "note-1": 0
     },
-    "points_estimated_share": 0.05,
-    "points_unpriced": 11268
+    "points_estimated_share": 0.04,
+    "points_unpriced": 18762
   },
-  "latest_commit_sha": "a38d0fa"
+  "latest_commit_sha": "47d5778"
 }

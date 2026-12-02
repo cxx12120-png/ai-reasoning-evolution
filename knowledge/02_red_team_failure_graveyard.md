@@ -12,3 +12,12 @@
 - **被拒/未合并 PR #98175**：`L-clb-168` — 反馈摘要：[pequalnp-intake[bot]]: Closed by the hourly sweep: the verdict posted above stands as posted, and this pull request has not changed in six hours. Nothing is lost: the unit stays open, and a fresh pull request for the sa
 - **被拒/未合并 PR #97868**：`L-clb-146` — 反馈摘要：[pequalnp-intake[bot]]: Closed by the hourly sweep: the verdict posted above stands as posted, and this pull request has not changed in six hours. Nothing is lost: the unit stays open, and a fresh pull request for the sa
 <!-- AUTO-LEARN:2026-12-01:END -->
+
+<!-- AUTO-LEARN:2026-12-02:START -->
+## 2026-12-02 蒸馏记录
+
+- **被拒/未合并 PR #135761**：`L-meta-124675` — 反馈摘要：[pequalnp-intake[bot]]: This unit has been stood down: the attack no longer needs it, so this pull request will not be checked or merged. Thank you for the work. Ask the desk for another unit; it now hands out only units
+- **被拒/未合并 PR #135758**：`L-meta-124663` — 反馈摘要：[pequalnp-intake[bot]]: This unit has been stood down: the attack no longer needs it, so this pull request will not be checked or merged. Thank you for the work. Ask the desk for another unit; it now hands out only units
+- **被拒/未合并 PR #135753**：`L-meta-124669` — 反馈摘要：[pequalnp-intake[bot]]: This unit has been stood down: the attack no longer needs it, so this pull request will not be checked or merged. Thank you for the work. Ask the desk for another unit; it now hands out only units
+- **被拒/未合并 PR #135746**：`L-meta-124667` — 反馈摘要：[pequalnp-intake[bot]]: This unit has been stood down: the attack no longer needs it, so this pull request will not be checked or merged. Thank you for the work. Ask the desk for another unit; it now hands out only units
+<!-- AUTO-LEARN:2026-12-02:END -->
