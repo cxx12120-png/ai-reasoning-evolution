@@ -2,8 +2,8 @@ name: Daily Cloud AI Learning
 
 on:
   schedule:
-    # 每天 UTC 01:00（北京时间 09:00）自动在云端运行学习与知识库更新
-    - cron: '0 1 * * *'
+    # 每天 UTC 01:23（北京时间 09:23，错开全球整点高峰）自动在云端运行学习与知识库更新
+    - cron: '23 1 * * *'
   workflow_dispatch:
 
 permissions:

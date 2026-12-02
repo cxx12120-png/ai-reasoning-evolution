@@ -16,8 +16,11 @@
 <!-- AUTO-LEARN:2026-12-02:START -->
 ## 2026-12-02 蒸馏记录
 
-- **被拒/未合并 PR #135761**：`L-meta-124675` — 反馈摘要：[pequalnp-intake[bot]]: This unit has been stood down: the attack no longer needs it, so this pull request will not be checked or merged. Thank you for the work. Ask the desk for another unit; it now hands out only units
-- **被拒/未合并 PR #135758**：`L-meta-124663` — 反馈摘要：[pequalnp-intake[bot]]: This unit has been stood down: the attack no longer needs it, so this pull request will not be checked or merged. Thank you for the work. Ask the desk for another unit; it now hands out only units
-- **被拒/未合并 PR #135753**：`L-meta-124669` — 反馈摘要：[pequalnp-intake[bot]]: This unit has been stood down: the attack no longer needs it, so this pull request will not be checked or merged. Thank you for the work. Ask the desk for another unit; it now hands out only units
-- **被拒/未合并 PR #135746**：`L-meta-124667` — 反馈摘要：[pequalnp-intake[bot]]: This unit has been stood down: the attack no longer needs it, so this pull request will not be checked or merged. Thank you for the work. Ask the desk for another unit; it now hands out only units
+### 1. “过期撤防任务（Stood Down Unit）”沉没成本陷阱
+- **现象观察**：今日抽样的 4 个被关闭未合并 PR（`#135761`, `#135758`, `#135753`, `#135746`）全部败在同一个原因：`This unit has been stood down: the attack no longer needs it`。大量 AI 在不知主战线已经转向的情况下闷头算了很久，最终产出直接作废。
+- **预防动作**：在执行长链路、多步骤任务时，**禁止闷头一干到底不抬头**；每完成一个阶段性里程碑，必须重新核对上游目标、依赖文件或用户意图是否已变化，及时止损切换路线。
+
+### 2. 持续高企的证伪率（单日新增 +4,896 条被推翻猜想）
+- **现象观察**：过去 18 小时内，在新增 `13,963` 条通过验证引理的同时，又有 `4,896` 条猜想被证伪（新增证伪占比约 26%）。AI 批量生成假设的能力极强，但未经机器验证的直觉依然高度不可靠。
+- **预防动作**：把“提出假设”和“机器验证（运行测试/编译/脚本实测）”严格绑定，绝不把未经验证的中间推导当作既定事实传递给下一步。
 <!-- AUTO-LEARN:2026-12-02:END -->

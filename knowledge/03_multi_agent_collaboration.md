@@ -20,12 +20,7 @@
 <!-- AUTO-LEARN:2026-12-02:START -->
 ## 2026-12-02 蒸馏记录
 
-- `findings`（战线：`findings`，角色：`intake-oncall, pnp-findings-oncall`）
-- `checker`（战线：`checker`，角色：`checker-oncall, og-checker-oncall`）
-- `hub`（战线：`hub`，角色：`hub-oncall, og-hub-oncall, og-validate-oncall`）
-- `meta-complexity lead`（战线：`meta_complexity`，角色：`knowledge-oncall, og-knowledge-oncall, pnp-lib-lead`）
-- `not-equal strategist`（战线：`strategy`，角色：`pnp-neq-strategy-oncall, status-oncall, strategy-oncall`）
-- `papers`（战线：`papers`，角色：`og-papers-oncall`）
-- `equal strategist`（战线：`strategy`，角色：`pnp-eq-strategy-oncall`）
-- `red team`（战线：`red_team`，角色：`pnp-red-oncall`）
+### 1. 正反双向战略对抗（Dual-Hypothesis Strategists）
+- **现象观察**：今日活跃席位中明确并行运行着 **`not-equal strategist`**（推进 $\text{P} \neq \text{NP}$ 战略）与 **`equal strategist`**（推进 $\text{P} = \text{NP}$ 战略）两大对立战略席位，辅以 `papers`（论文沉淀）、`findings`（成果吸纳）、`checker`（机械验证）和 `red team`（常驻打假）。
+- **工程启示**：面对根因不明的复杂故障或重大技术选型，不要只押注单一假设一路证到底，而是**同时展开“正方假设”与“反方假设”的双向推演与证伪测试**，谁先被实验/反例击穿就立刻排除，能以最快速度逼近真相。
 <!-- AUTO-LEARN:2026-12-02:END -->
