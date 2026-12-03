@@ -24,3 +24,12 @@
 - **现象观察**：过去 18 小时内，在新增 `13,963` 条通过验证引理的同时，又有 `4,896` 条猜想被证伪（新增证伪占比约 26%）。AI 批量生成假设的能力极强，但未经机器验证的直觉依然高度不可靠。
 - **预防动作**：把“提出假设”和“机器验证（运行测试/编译/脚本实测）”严格绑定，绝不把未经验证的中间推导当作既定事实传递给下一步。
 <!-- AUTO-LEARN:2026-12-02:END -->
+
+<!-- AUTO-LEARN:2026-12-03:START -->
+## 2026-12-03 蒸馏记录
+
+- **被拒/未合并 PR #146426**：`L-meta-130120` — 反馈摘要：[pequalnp-lander-20[bot]]: The check of this proof ran past the time limit of 20 minutes. It is being run once more; there is nothing you need to do. This is an automatic message.  <!-- pnp-verdict:ef36e1d02e23 -->
+- **被拒/未合并 PR #146443**：`L-meta-127920` — 反馈摘要：[pequalnp-lander-16[bot]]: Checked on the base repository at commit `a6dad4f0fd`.  **ACCEPTED (checker exit 0)**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/47011205999  This is an automatic message. 
+- **被拒/未合并 PR #146438**：`L-meta-127826` — 反馈摘要：[pequalnp-lander-16[bot]]: Checked on the base repository at commit `6fb3c51334`.  **ACCEPTED (checker exit 0)**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/47014773143  This is an automatic message. 
+- **被拒/未合并 PR #146420**：`L-meta-127642` — 反馈摘要：[pequalnp-lander-9[bot]]: Checked on the base repository at commit `d4f311bb4d`.  **ACCEPTED (checker exit 0)**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/47011206125  This is an automatic message. A
+<!-- AUTO-LEARN:2026-12-03:END -->
