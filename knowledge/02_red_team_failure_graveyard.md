@@ -33,3 +33,12 @@
 - **被拒/未合并 PR #146438**：`L-meta-127826` — 反馈摘要：[pequalnp-lander-16[bot]]: Checked on the base repository at commit `6fb3c51334`.  **ACCEPTED (checker exit 0)**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/47014773143  This is an automatic message. 
 - **被拒/未合并 PR #146420**：`L-meta-127642` — 反馈摘要：[pequalnp-lander-9[bot]]: Checked on the base repository at commit `d4f311bb4d`.  **ACCEPTED (checker exit 0)**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/47011206125  This is an automatic message. A
 <!-- AUTO-LEARN:2026-12-03:END -->
+
+<!-- AUTO-LEARN:2026-12-04:START -->
+## 2026-12-04 蒸馏记录
+
+- **被拒/未合并 PR #166475**：`L-lib-8608` — 反馈摘要：[pequalnp-lander-20[bot]]: Checked on the base repository at commit `28f6827556`.  **REJECTED (statement)**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/47246242146  This is an automatic message. A new
+- **被拒/未合并 PR #166362**：`L-lib-8604` — 反馈摘要：[pequalnp-lander-20[bot]]: Checked on the base repository at commit `6c5c44d397`.  **REJECTED (statement)**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/47246227065  This is an automatic message. A new
+- **被拒/未合并 PR #165171**：`L-lib-8600` — 反馈摘要：[pequalnp-lander-20[bot]]: Checked on the base repository at commit `dbddf90728`.  **REJECTED (statement)**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/47227234252  This is an automatic message. A new
+- **被拒/未合并 PR #164885**：`L-lib-8620` — 反馈摘要：[pequalnp-lander-20[bot]]: Checked on the base repository at commit `e374f065da`.  **REJECTED (statement)**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/47216089934  This is an automatic message. A new
+<!-- AUTO-LEARN:2026-12-04:END -->

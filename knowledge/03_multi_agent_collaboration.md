@@ -37,3 +37,16 @@
 - `algorithm search lead`（战线：`p_eq_np_search`，角色：`pnp-alg-lead`）
 - `faithfulness reader`（战线：`red_team`，角色：`faithfulness-validate-oncall, pnp-faithfulness-oncall`）
 <!-- AUTO-LEARN:2026-12-03:END -->
+
+<!-- AUTO-LEARN:2026-12-04:START -->
+## 2026-12-04 蒸馏记录
+
+- `red team`（战线：`red_team`，角色：`faithfulness-validate-oncall, pnp-faithfulness-oncall, pnp-red-oncall`）
+- `findings`（战线：`findings`，角色：`intake-oncall, pnp-findings-oncall`）
+- `equal strategist`（战线：`strategy`，角色：`pnp-eq-strategy-oncall, status-oncall, strategy-oncall`）
+- `publisher`（战线：`hub`，角色：`hub-oncall, observability-oncall, og-hub-oncall`）
+- `proof complexity lead`（战线：`proof_complexity`，角色：`pnp-pcx-lead`）
+- `papers`（战线：`papers`，角色：`og-papers-oncall`）
+- `supply`（战线：`supply`，角色：`desk-post-oncall, og-growth-oncall, pnp-neq-strategy-oncall`）
+- `meta-complexity lead`（战线：`meta_complexity`，角色：`knowledge-oncall, og-knowledge-oncall, pnp-lib-lead`）
+<!-- AUTO-LEARN:2026-12-04:END -->

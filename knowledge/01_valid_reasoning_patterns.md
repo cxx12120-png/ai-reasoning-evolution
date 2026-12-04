@@ -29,3 +29,10 @@
 - **已验证提交 `3eb0a60`**：L-meta-133950 (#151886)（涉及 `lean/PEqualNP/Outside/L_meta_133950.lean`）
 - **已验证提交 `0a72f2d`**：L-meta-133958 (#151925)（涉及 `lean/PEqualNP/Outside/L_meta_133958.lean`）
 <!-- AUTO-LEARN:2026-12-03:END -->
+
+<!-- AUTO-LEARN:2026-12-04:START -->
+## 2026-12-04 蒸馏记录
+
+- **已验证提交 `accee58`**：L-meta-137145 (#164635)（涉及 `lean/PEqualNP/Outside/L_meta_137145.lean`）
+- **已验证提交 `fa132fa`**：L-meta-138455 (#164862)（涉及 `lean/PEqualNP/Outside/L_meta_138455.lean`）
+<!-- AUTO-LEARN:2026-12-04:END -->
