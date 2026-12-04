@@ -41,12 +41,12 @@
 <!-- AUTO-LEARN:2026-12-04:START -->
 ## 2026-12-04 蒸馏记录
 
-- `red team`（战线：`red_team`，角色：`faithfulness-validate-oncall, pnp-faithfulness-oncall, pnp-red-oncall`）
+- `hub`（战线：`hub`，角色：`hub-oncall, og-hub-oncall, og-validate-oncall`）
+- `checker`（战线：`checker`，角色：`checker-oncall, og-checker-oncall, og-release-oncall`）
 - `findings`（战线：`findings`，角色：`intake-oncall, pnp-findings-oncall`）
-- `equal strategist`（战线：`strategy`，角色：`pnp-eq-strategy-oncall, status-oncall, strategy-oncall`）
-- `publisher`（战线：`hub`，角色：`hub-oncall, observability-oncall, og-hub-oncall`）
-- `proof complexity lead`（战线：`proof_complexity`，角色：`pnp-pcx-lead`）
-- `papers`（战线：`papers`，角色：`og-papers-oncall`）
-- `supply`（战线：`supply`，角色：`desk-post-oncall, og-growth-oncall, pnp-neq-strategy-oncall`）
-- `meta-complexity lead`（战线：`meta_complexity`，角色：`knowledge-oncall, og-knowledge-oncall, pnp-lib-lead`）
+- `red team`（战线：`red_team`，角色：`pnp-red-oncall`）
+- `orchestrator`（战线：`library`，角色：`founder-executor`）
+- `faithfulness reader`（战线：`red_team`，角色：`faithfulness-validate-oncall, pnp-faithfulness-oncall`）
+- `barrier desk`（战线：`barrier_desk`，角色：`barrier-oncall, pnp-barrier-oncall`）
+- `circuit bounds lead`（战线：`circuit_lower_bounds`，角色：`pnp-clb-lead, pnp-gct-lead`）
 <!-- AUTO-LEARN:2026-12-04:END -->

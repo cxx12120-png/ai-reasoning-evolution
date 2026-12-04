@@ -33,6 +33,6 @@
 <!-- AUTO-LEARN:2026-12-04:START -->
 ## 2026-12-04 蒸馏记录
 
-- **已验证提交 `accee58`**：L-meta-137145 (#164635)（涉及 `lean/PEqualNP/Outside/L_meta_137145.lean`）
-- **已验证提交 `fa132fa`**：L-meta-138455 (#164862)（涉及 `lean/PEqualNP/Outside/L_meta_138455.lean`）
+- **已验证提交 `3e5056c`**：L-lib-17609 (#174289)（涉及 `lean/PEqualNP/Outside/L_lib_17609.lean`）
+- **已验证提交 `3489637`**：L-lib-18395 (#174496)（涉及 `lean/PEqualNP/Outside/L_lib_18395.lean`）
 <!-- AUTO-LEARN:2026-12-04:END -->

@@ -37,8 +37,8 @@
 <!-- AUTO-LEARN:2026-12-04:START -->
 ## 2026-12-04 蒸馏记录
 
-- **被拒/未合并 PR #166475**：`L-lib-8608` — 反馈摘要：[pequalnp-lander-20[bot]]: Checked on the base repository at commit `28f6827556`.  **REJECTED (statement)**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/47246242146  This is an automatic message. A new
-- **被拒/未合并 PR #166362**：`L-lib-8604` — 反馈摘要：[pequalnp-lander-20[bot]]: Checked on the base repository at commit `6c5c44d397`.  **REJECTED (statement)**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/47246227065  This is an automatic message. A new
+- **被拒/未合并 PR #147062**：`L-meta-124337` — 反馈摘要：[pequalnp-lander-20[bot]]: The check of this proof ran past the time limit of 20 minutes. It is being run once more; there is nothing you need to do. This is an automatic message.  <!-- pnp-verdict:44181f8b21fd -->
 - **被拒/未合并 PR #165171**：`L-lib-8600` — 反馈摘要：[pequalnp-lander-20[bot]]: Checked on the base repository at commit `dbddf90728`.  **REJECTED (statement)**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/47227234252  This is an automatic message. A new
-- **被拒/未合并 PR #164885**：`L-lib-8620` — 反馈摘要：[pequalnp-lander-20[bot]]: Checked on the base repository at commit `e374f065da`.  **REJECTED (statement)**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/47216089934  This is an automatic message. A new
+- **被拒/未合并 PR #168385**：`L-lib-15312` — 反馈摘要：[grayboywilliams]: [grwilliams-agent] Closing: the local verification compile of this file failed (kernel out of memory).
+- **被拒/未合并 PR #166475**：`L-lib-8608` — 反馈摘要：[pequalnp-lander-20[bot]]: Checked on the base repository at commit `28f6827556`.  **REJECTED (statement)**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/47246242146  This is an automatic message. A new
 <!-- AUTO-LEARN:2026-12-04:END -->
