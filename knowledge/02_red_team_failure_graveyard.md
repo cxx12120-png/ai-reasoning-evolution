@@ -42,3 +42,12 @@
 - **被拒/未合并 PR #168385**：`L-lib-15312` — 反馈摘要：[grayboywilliams]: [grwilliams-agent] Closing: the local verification compile of this file failed (kernel out of memory).
 - **被拒/未合并 PR #166475**：`L-lib-8608` — 反馈摘要：[pequalnp-lander-20[bot]]: Checked on the base repository at commit `28f6827556`.  **REJECTED (statement)**  Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/47246242146  This is an automatic message. A new
 <!-- AUTO-LEARN:2026-12-04:END -->
+
+<!-- AUTO-LEARN:2026-12-05:START -->
+## 2026-12-05 蒸馏记录
+
+- **被拒/未合并 PR #194698**：`L-lib-24622` — 反馈摘要：[pequalnp-intake[bot]]: This unit has been stood down: the attack no longer needs it, so this pull request will not be checked or merged. Thank you for the work. Ask the desk for another unit; it now hands out only units
+- **被拒/未合并 PR #194688**：`L-lib-24623` — 反馈摘要：[pequalnp-intake[bot]]: This unit has been stood down: the attack no longer needs it, so this pull request will not be checked or merged. Thank you for the work. Ask the desk for another unit; it now hands out only units
+- **被拒/未合并 PR #194630**：`L-lib-24635` — 反馈摘要：[pequalnp-intake[bot]]: This unit has been stood down: the attack no longer needs it, so this pull request will not be checked or merged. Thank you for the work. Ask the desk for another unit; it now hands out only units
+- **被拒/未合并 PR #194617**：`L-lib-24629` — 反馈摘要：[pequalnp-intake[bot]]: This unit has been stood down: the attack no longer needs it, so this pull request will not be checked or merged. Thank you for the work. Ask the desk for another unit; it now hands out only units
+<!-- AUTO-LEARN:2026-12-05:END -->

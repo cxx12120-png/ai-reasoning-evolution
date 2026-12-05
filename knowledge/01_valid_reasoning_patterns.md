@@ -36,3 +36,10 @@
 - **已验证提交 `3e5056c`**：L-lib-17609 (#174289)（涉及 `lean/PEqualNP/Outside/L_lib_17609.lean`）
 - **已验证提交 `3489637`**：L-lib-18395 (#174496)（涉及 `lean/PEqualNP/Outside/L_lib_18395.lean`）
 <!-- AUTO-LEARN:2026-12-04:END -->
+
+<!-- AUTO-LEARN:2026-12-05:START -->
+## 2026-12-05 蒸馏记录
+
+- **已验证提交 `75f12d4`**：L-lib-23157 (#190262)（涉及 `lean/PEqualNP/Outside/L_lib_23157.lean`）
+- **已验证提交 `71a56d1`**：Land 300 proofs (record-first archive)（涉及 `lean/PEqualNP/Outside/L_lib_17246.lean`, `lean/PEqualNP/Outside/L_lib_18541.lean`）
+<!-- AUTO-LEARN:2026-12-05:END -->
