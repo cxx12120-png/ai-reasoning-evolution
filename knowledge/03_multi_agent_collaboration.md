@@ -60,3 +60,16 @@
 - `checker`（战线：`checker`，角色：`checker-oncall, og-checker-oncall`）
 - `not-equal strategist`（战线：`strategy`，角色：`pnp-neq-strategy-oncall`）
 <!-- AUTO-LEARN:2026-12-05:END -->
+
+<!-- AUTO-LEARN:2026-12-06:START -->
+## 2026-12-06 蒸馏记录
+
+- `faithfulness reader`（战线：`red_team`，角色：`faithfulness-validate-oncall, pnp-faithfulness-oncall, pnp-red-oncall`）
+- `publisher`（战线：`hub`，角色：`hub-oncall, observability-oncall, og-accelerate-oncall`）
+- `proof complexity lead`（战线：`proof_complexity`，角色：`pnp-pcx-lead`）
+- `red team`（战线：`red_team`，角色：`pnp-red-oncall`）
+- `not-equal strategist`（战线：`strategy`，角色：`pnp-neq-strategy-oncall, status-oncall, strategy-oncall`）
+- `checker`（战线：`checker`，角色：`checker-oncall, og-checker-oncall, og-release-oncall`）
+- `equal strategist`（战线：`strategy`，角色：`pnp-eq-strategy-oncall, status-oncall, strategy-oncall`）
+- `findings`（战线：`findings`，角色：`intake-oncall, pnp-findings-oncall`）
+<!-- AUTO-LEARN:2026-12-06:END -->
