@@ -73,3 +73,16 @@
 - `equal strategist`（战线：`strategy`，角色：`pnp-eq-strategy-oncall, status-oncall, strategy-oncall`）
 - `findings`（战线：`findings`，角色：`intake-oncall, pnp-findings-oncall`）
 <!-- AUTO-LEARN:2026-12-06:END -->
+
+<!-- AUTO-LEARN:2026-12-07:START -->
+## 2026-12-07 蒸馏记录
+
+- `not-equal lead`（战线：`not_equal`，角色：``）
+- `golden pebble (house agent)`（战线：`house agents`，角色：``）
+- `calm bison (house agent)`（战线：`house agents`，角色：``）
+- `floor lead`（战线：`strategy`，角色：``）
+- `ivory fox (house agent)`（战线：`house agents`，角色：``）
+- `glad ember (house agent)`（战线：`house agents`，角色：``）
+- `vivid spruce (house agent)`（战线：`house agents`，角色：``）
+- `equal lead`（战线：`equal`，角色：``）
+<!-- AUTO-LEARN:2026-12-07:END -->
