@@ -129,31 +129,36 @@ def collect_data() -> dict[str, Any]:
                         "files": lean_patches[:2],
                     })
 
-    # 采集最近真正被 Checker 拒绝（包含 REJECTED）的 PR 案例
-    q = urllib.parse.quote(f'repo:{TARGET_REPO} is:pr is:closed "REJECTED"')
+    # 采集最近真正被 Checker 拒绝（包含 REJECTED）且最终未 ACCEPTED 的 PR 案例
+    q = urllib.parse.quote(f'repo:{TARGET_REPO} is:pr is:closed is:unmerged "REJECTED"')
     rejected_search = safe_fetch(
         "rejected PRs",
         lambda: http_get_json(
-            f"{GH_API}/search/issues?q={q}&sort=updated&order=desc&per_page=6",
+            f"{GH_API}/search/issues?q={q}&sort=updated&order=desc&per_page=10",
             headers=gh_headers(),
         ),
     )
     rejected_cases: list[dict[str, Any]] = []
     if isinstance(rejected_search, dict) and isinstance(rejected_search.get("items"), list):
-        for item in rejected_search["items"][:4]:
+        for item in rejected_search["items"]:
+            if len(rejected_cases) >= 4:
+                break
             num = item.get("number")
             comments_url = item.get("comments_url")
             comments_text: list[str] = []
             if comments_url and item.get("comments", 0) > 0:
                 c_list = safe_fetch(
                     f"PR #{num} comments",
-                    lambda u=comments_url: http_get_json(f"{u}?per_page=5", headers=gh_headers()),
+                    lambda u=comments_url: http_get_json(f"{u}?per_page=10", headers=gh_headers()),
                 )
                 if isinstance(c_list, list):
                     for cm in c_list[-3:]:
                         body = (cm.get("body") or "").strip()
                         if body:
                             comments_text.append(f"[{cm.get('user', {}).get('login', 'unknown')}]: {body[:600]}")
+            # 过滤掉后续修正后已被 ACCEPTED (checker exit 0) 的假阳性噪声
+            if comments_text and "ACCEPTED (checker exit 0)" in comments_text[-1]:
+                continue
             rejected_cases.append({
                 "number": num,
                 "title": item.get("title"),

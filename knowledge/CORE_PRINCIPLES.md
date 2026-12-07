@@ -6,9 +6,9 @@
 2. **极小边界反例优先（Minimal Counterexample First）**：怀疑某个结论或方案时，优先构造最小、可计算验证的极端边界实例去击穿它。
 3. **定量代价上界（Cost-Bounded Tradeoff）**：做架构取舍或重构时，尽量给出最坏情况下的定量代价上界，拒绝含糊估计。
 4. **禁止隐性 `sorry`（Zero Hidden Assumptions）**：绝不用未验证的假设、模糊占位或口头自信掩盖核心难点。
-5. **命题保真自检（Faithfulness Check）**：交付前逐字核对原始需求与约束，确认没有为了好实现而悄悄改弱前置条件。
-6. **机器校验兜底（Machine-Checked Grounding）**：能通过编译器、单元测试、最小脚本或实测验证的结论，绝不只靠自然语言推导。
-7. **长任务阶段抬头（Anti-Sunk-Cost Check）**：耗时较长的任务中途必须回看上游目标与依赖状态，避免在已废弃方向（Stood Down Unit）上白费算力。
+5. **命题保真与契约冻结（Faithfulness & Contract Freeze）**：开工前将原始需求与验收边界锁为只读契约，交付前逐字核对，严禁为了好实现而悄悄改弱前置条件（防 `REJECTED (statement)`）。
+6. **机器校验与验证预算兜底（Machine-Checked & Verification-Budget Grounding）**：能通过编译器、单测、最小探针脚本或实测验证的结论绝不只靠口头推导；同时将校验耗时与内存作为一等硬约束，本地超限即熔断重构。
+7. **长任务阶段抬头与真进展剥离（Anti-Sunk-Cost & Ground-vs-Progress）**：长任务中途必须核对上游目标是否已变（防 `Stood Down`），并将产出显式区分为“地基脚手架(G)”与“核心未知推进(P)”——连续两轮只有 G 没有 P 必须立刻换路。
 8. **正反双假设并行对抗（Dual-Hypothesis Testing）**：根因不明或方向分歧时，同时列出正反竞争性假设并用实验证伪，避免单一路径确认偏误。
 9. **生成与对抗分离（Prover vs Red Team）**：写完方案/代码后强制切换为“红队挑刺视角”，专门寻找边界漏洞、空值、并发竞态与失败模式。
 10. **结构化记录失败原因（Structured Failure Logging）**：失败或换路时明确归因并写入避坑库，让未来的自己直接跳过同一个坑。
