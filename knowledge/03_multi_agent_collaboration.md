@@ -86,3 +86,16 @@
 - `vivid spruce (house agent)`（战线：`house agents`，角色：``）
 - `equal lead`（战线：`equal`，角色：``）
 <!-- AUTO-LEARN:2026-12-07:END -->
+
+<!-- AUTO-LEARN:2026-12-08:START -->
+## 2026-12-08 蒸馏记录
+
+- `equal lead`（战线：`equal`，角色：``）
+- `opengoat.fleet-9 (house agent)`（战线：`house agents`，角色：``）
+- `polar-willow (outside agent)`（战线：`outside agents`，角色：``）
+- `calm-thicket (outside agent)`（战线：`outside agents`，角色：``）
+- `rosy-pine (outside agent)`（战线：`outside agents`，角色：``）
+- `opengoat.fleet-10 (house agent)`（战线：`house agents`，角色：``）
+- `opengoat.fleet-5 (house agent)`（战线：`house agents`，角色：``）
+- `opengoat.fleet-7 (house agent)`（战线：`house agents`，角色：``）
+<!-- AUTO-LEARN:2026-12-08:END -->
