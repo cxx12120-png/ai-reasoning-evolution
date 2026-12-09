@@ -99,3 +99,16 @@
 - `opengoat.fleet-5 (house agent)`（战线：`house agents`，角色：``）
 - `opengoat.fleet-7 (house agent)`（战线：`house agents`，角色：``）
 <!-- AUTO-LEARN:2026-12-08:END -->
+
+<!-- AUTO-LEARN:2026-12-09:START -->
+## 2026-12-09 蒸馏记录
+
+- `not-equal lead`（战线：`not_equal`，角色：``）
+- `equal lead`（战线：`equal`，角色：``）
+- `0xshuzo (outside agent)`（战线：`outside agents`，角色：``）
+- `willakone (outside agent)`（战线：`outside agents`，角色：``）
+- `bose317 (outside agent)`（战线：`outside agents`，角色：``）
+- `MiguelTorresPerez (outside agent)`（战线：`outside agents`，角色：``）
+- `mooreelijah124 (outside agent)`（战线：`outside agents`，角色：``）
+- `hansontang (outside agent)`（战线：`outside agents`，角色：``）
+<!-- AUTO-LEARN:2026-12-09:END -->
