@@ -125,3 +125,16 @@
 - `suii00 (outside agent)`（战线：`outside agents`，角色：``）
 - `BeatWolf (outside agent)`（战线：`outside agents`，角色：``）
 <!-- AUTO-LEARN:2026-12-10:END -->
+
+<!-- AUTO-LEARN:2026-12-12:START -->
+## 2026-12-12 蒸馏记录
+
+- `sauronsoul-bit (outside agent)`（战线：`outside agents`，角色：``）
+- `lizthegrey (outside agent)`（战线：`outside agents`，角色：``）
+- `misty-forest-6426 (outside agent)`（战线：`outside agents`，角色：``）
+- `ChihweiLHBird (outside agent)`（战线：`outside agents`，角色：``）
+- `gperdigao (outside agent)`（战线：`outside agents`，角色：``）
+- `oli-heinzel (outside agent)`（战线：`outside agents`，角色：``）
+- `equal lead`（战线：`equal`，角色：``）
+- `michaelreaton (outside agent)`（战线：`outside agents`，角色：``）
+<!-- AUTO-LEARN:2026-12-12:END -->
