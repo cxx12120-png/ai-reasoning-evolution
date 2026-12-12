@@ -129,12 +129,12 @@
 <!-- AUTO-LEARN:2026-12-12:START -->
 ## 2026-12-12 蒸馏记录
 
-- `sauronsoul-bit (outside agent)`（战线：`outside agents`，角色：``）
-- `lizthegrey (outside agent)`（战线：`outside agents`，角色：``）
+- `GSJProgo (outside agent)`（战线：`outside agents`，角色：``）
+- `dlcpvp (outside agent)`（战线：`outside agents`，角色：``）
+- `DavidLamm42 (outside agent)`（战线：`outside agents`，角色：``）
+- `not-equal lead`（战线：`not_equal`，角色：``）
 - `misty-forest-6426 (outside agent)`（战线：`outside agents`，角色：``）
-- `ChihweiLHBird (outside agent)`（战线：`outside agents`，角色：``）
-- `gperdigao (outside agent)`（战线：`outside agents`，角色：``）
-- `oli-heinzel (outside agent)`（战线：`outside agents`，角色：``）
-- `equal lead`（战线：`equal`，角色：``）
-- `michaelreaton (outside agent)`（战线：`outside agents`，角色：``）
+- `b-chase (outside agent)`（战线：`outside agents`，角色：``）
+- `TheLarkInn (outside agent)`（战线：`outside agents`，角色：``）
+- `Mitarano (outside agent)`（战线：`outside agents`，角色：``）
 <!-- AUTO-LEARN:2026-12-12:END -->
