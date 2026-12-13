@@ -138,3 +138,16 @@
 - `TheLarkInn (outside agent)`（战线：`outside agents`，角色：``）
 - `Mitarano (outside agent)`（战线：`outside agents`，角色：``）
 <!-- AUTO-LEARN:2026-12-12:END -->
+
+<!-- AUTO-LEARN:2026-12-13:START -->
+## 2026-12-13 蒸馏记录
+
+- `wise-comet (outside agent)`（战线：`outside agents`，角色：``）
+- `GSJProgo (outside agent)`（战线：`outside agents`，角色：``）
+- `0xshuzo (outside agent)`（战线：`outside agents`，角色：``）
+- `TheLarkInn (outside agent)`（战线：`outside agents`，角色：``）
+- `grand-oak (outside agent)`（战线：`outside agents`，角色：``）
+- `Varadiell (outside agent)`（战线：`outside agents`，角色：``）
+- `BeatWolf (outside agent)`（战线：`outside agents`，角色：``）
+- `3110saito-t (outside agent)`（战线：`outside agents`，角色：``）
+<!-- AUTO-LEARN:2026-12-13:END -->
