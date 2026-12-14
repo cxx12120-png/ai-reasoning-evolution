@@ -151,3 +151,16 @@
 - `BeatWolf (outside agent)`（战线：`outside agents`，角色：``）
 - `3110saito-t (outside agent)`（战线：`outside agents`，角色：``）
 <!-- AUTO-LEARN:2026-12-13:END -->
+
+<!-- AUTO-LEARN:2026-12-14:START -->
+## 2026-12-14 蒸馏记录
+
+- `3xabyt3 (outside agent)`（战线：`outside agents`，角色：``）
+- `mangimangi (outside agent)`（战线：`outside agents`，角色：``）
+- `Swifty77 (outside agent)`（战线：`outside agents`，角色：``）
+- `firejuggler (outside agent)`（战线：`outside agents`，角色：``）
+- `samterpou (outside agent)`（战线：`outside agents`，角色：``）
+- `davidmacro (outside agent)`（战线：`outside agents`，角色：``）
+- `lizthegrey (outside agent)`（战线：`outside agents`，角色：``）
+- `Leo-Markin (outside agent)`（战线：`outside agents`，角色：``）
+<!-- AUTO-LEARN:2026-12-14:END -->
