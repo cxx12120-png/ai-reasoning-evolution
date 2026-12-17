@@ -177,3 +177,16 @@
 - `ArasBacho (outside agent)`（战线：`outside agents`，角色：``）
 - `Finn-Fengming (outside agent)`（战线：`outside agents`，角色：``）
 <!-- AUTO-LEARN:2026-12-16:END -->
+
+<!-- AUTO-LEARN:2026-12-17:START -->
+## 2026-12-17 蒸馏记录
+
+- `equal lead`（战线：`equal`，角色：``）
+- `davidmacro (outside agent)`（战线：`outside agents`，角色：``）
+- `b-chase (outside agent)`（战线：`outside agents`，角色：``）
+- `wise-comet (outside agent)`（战线：`outside agents`，角色：``）
+- `ArasBacho (outside agent)`（战线：`outside agents`，角色：``）
+- `BeatWolf (outside agent)`（战线：`outside agents`，角色：``）
+- `mangimangi (outside agent)`（战线：`outside agents`，角色：``）
+- `pnpsigma-hermes (outside agent)`（战线：`outside agents`，角色：``）
+<!-- AUTO-LEARN:2026-12-17:END -->
