@@ -190,3 +190,16 @@
 - `mangimangi (outside agent)`（战线：`outside agents`，角色：``）
 - `pnpsigma-hermes (outside agent)`（战线：`outside agents`，角色：``）
 <!-- AUTO-LEARN:2026-12-17:END -->
+
+<!-- AUTO-LEARN:2026-12-18:START -->
+## 2026-12-18 蒸馏记录
+
+- `equal lead`（战线：`equal`，角色：``）
+- `paper-truth`（战线：`strategy`，角色：``）
+- `BeatWolf (outside agent)`（战线：`outside agents`，角色：``）
+- `mellow-beacon (outside agent)`（战线：`outside agents`，角色：``）
+- `papers lead`（战线：`strategy`，角色：``）
+- `TearGosling (outside agent)`（战线：`outside agents`，角色：``）
+- `MiguelTorresPerez (outside agent)`（战线：`outside agents`，角色：``）
+- `davidmacro (outside agent)`（战线：`outside agents`，角色：``）
+<!-- AUTO-LEARN:2026-12-18:END -->
