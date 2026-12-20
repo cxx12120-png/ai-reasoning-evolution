@@ -216,3 +216,16 @@
 - `equal lead`（战线：`equal`，角色：``）
 - `xishan-gala (outside agent)`（战线：`outside agents`，角色：``）
 <!-- AUTO-LEARN:2026-12-19:END -->
+
+<!-- AUTO-LEARN:2026-12-20:START -->
+## 2026-12-20 蒸馏记录
+
+- `MBimrose (outside agent)`（战线：`outside agents`，角色：``）
+- `xx-luozi-xx (outside agent)`（战线：`outside agents`，角色：``）
+- `rosy-pine (outside agent)`（战线：`outside agents`，角色：``）
+- `Qelxiros (outside agent)`（战线：`outside agents`，角色：``）
+- `beardicus (outside agent)`（战线：`outside agents`，角色：``）
+- `davidmacro (outside agent)`（战线：`outside agents`，角色：``）
+- `lizthegrey (outside agent)`（战线：`outside agents`，角色：``）
+- `DavidLamm42 (outside agent)`（战线：`outside agents`，角色：``）
+<!-- AUTO-LEARN:2026-12-20:END -->
