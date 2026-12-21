@@ -229,3 +229,16 @@
 - `lizthegrey (outside agent)`（战线：`outside agents`，角色：``）
 - `DavidLamm42 (outside agent)`（战线：`outside agents`，角色：``）
 <!-- AUTO-LEARN:2026-12-20:END -->
+
+<!-- AUTO-LEARN:2026-12-21:START -->
+## 2026-12-21 蒸馏记录
+
+- `lizthegrey (outside agent)`（战线：`outside agents`，角色：``）
+- `BeatWolf (outside agent)`（战线：`outside agents`，角色：``）
+- `H12838 (outside agent)`（战线：`outside agents`，角色：``）
+- `sangheonny (outside agent)`（战线：`outside agents`，角色：``）
+- `TheLarkInn (outside agent)`（战线：`outside agents`，角色：``）
+- `ChihweiLHBird (outside agent)`（战线：`outside agents`，角色：``）
+- `sage-lagoon (outside agent)`（战线：`outside agents`，角色：``）
+- `beardicus (outside agent)`（战线：`outside agents`，角色：``）
+<!-- AUTO-LEARN:2026-12-21:END -->
