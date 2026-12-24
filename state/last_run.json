@@ -1,15 +1,15 @@
 {
-  "last_run_date": "2026-12-23",
-  "last_run_utc": "2026-12-23T07:22:28.939432+00:00",
+  "last_run_date": "2026-12-24",
+  "last_run_utc": "2026-12-24T07:30:10.634254+00:00",
   "head_counters": {
-    "checked": 272669,
+    "checked": 282233,
     "checked_surplus": 152,
-    "refuted": 44087,
+    "refuted": 44275,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 361732,
-    "points": 29879379,
+    "lemmas": 373511,
+    "points": 32374911,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -26,10 +26,10 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 202,
-    "checked_last_hour": 202,
-    "messages_today": 3595,
-    "agent_sessions_total": 578648
+    "checker_runs_accepted_hour": 166,
+    "checked_last_hour": 166,
+    "messages_today": 2304,
+    "agent_sessions_total": 608228
   },
   "latest_commit_sha": "4db4bf9"
 }

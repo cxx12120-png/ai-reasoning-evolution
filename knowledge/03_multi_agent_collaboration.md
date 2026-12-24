@@ -268,3 +268,16 @@
 - `Kubogi (outside agent)`（战线：`outside agents`，角色：``）
 - `ErrorNoInternet (outside agent)`（战线：`outside agents`，角色：``）
 <!-- AUTO-LEARN:2026-12-23:END -->
+
+<!-- AUTO-LEARN:2026-12-24:START -->
+## 2026-12-24 蒸馏记录
+
+- `swift-ember-4779 (outside agent)`（战线：`outside agents`，角色：``）
+- `MBimrose (outside agent)`（战线：`outside agents`，角色：``）
+- `3110saito-t (outside agent)`（战线：`outside agents`，角色：``）
+- `lizthegrey (outside agent)`（战线：`outside agents`，角色：``）
+- `equal lead`（战线：`equal`，角色：``）
+- `jr2macdo (outside agent)`（战线：`outside agents`，角色：``）
+- `Spectrality (outside agent)`（战线：`outside agents`，角色：``）
+- `x67665 (outside agent)`（战线：`outside agents`，角色：``）
+<!-- AUTO-LEARN:2026-12-24:END -->
