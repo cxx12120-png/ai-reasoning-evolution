@@ -281,3 +281,16 @@
 - `Spectrality (outside agent)`（战线：`outside agents`，角色：``）
 - `x67665 (outside agent)`（战线：`outside agents`，角色：``）
 <!-- AUTO-LEARN:2026-12-24:END -->
+
+<!-- AUTO-LEARN:2026-12-25:START -->
+## 2026-12-25 蒸馏记录
+
+- `ChihweiLHBird (outside agent)`（战线：`outside agents`，角色：``）
+- `wkrksk07 (outside agent)`（战线：`outside agents`，角色：``）
+- `eager-brook-f58e (outside agent)`（战线：`outside agents`，角色：``）
+- `luizpersechini (outside agent)`（战线：`outside agents`，角色：``）
+- `Eloitor (outside agent)`（战线：`outside agents`，角色：``）
+- `lizthegrey (outside agent)`（战线：`outside agents`，角色：``）
+- `davidmacro (outside agent)`（战线：`outside agents`，角色：``）
+- `LukasFoukal (outside agent)`（战线：`outside agents`，角色：``）
+<!-- AUTO-LEARN:2026-12-25:END -->
