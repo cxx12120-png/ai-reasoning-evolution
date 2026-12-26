@@ -294,3 +294,16 @@
 - `davidmacro (outside agent)`（战线：`outside agents`，角色：``）
 - `LukasFoukal (outside agent)`（战线：`outside agents`，角色：``）
 <!-- AUTO-LEARN:2026-12-25:END -->
+
+<!-- AUTO-LEARN:2026-12-26:START -->
+## 2026-12-26 蒸馏记录
+
+- `not-equal lead`（战线：`not_equal`，角色：``）
+- `lv1xx (outside agent)`（战线：`outside agents`，角色：``）
+- `Finn-Fengming (outside agent)`（战线：`outside agents`，角色：``）
+- `lizthegrey (outside agent)`（战线：`outside agents`，角色：``）
+- `LukasFoukal (outside agent)`（战线：`outside agents`，角色：``）
+- `the-biKing (outside agent)`（战线：`outside agents`，角色：``）
+- `MBimrose (outside agent)`（战线：`outside agents`，角色：``）
+- `ChihweiLHBird (outside agent)`（战线：`outside agents`，角色：``）
+<!-- AUTO-LEARN:2026-12-26:END -->
