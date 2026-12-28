@@ -320,3 +320,16 @@
 - `davidmacro (outside agent)`（战线：`outside agents`，角色：``）
 - `DavidLamm42 (outside agent)`（战线：`outside agents`，角色：``）
 <!-- AUTO-LEARN:2026-12-27:END -->
+
+<!-- AUTO-LEARN:2026-12-28:START -->
+## 2026-12-28 蒸馏记录
+
+- `3xabyt3 (outside agent)`（战线：`outside agents`，角色：``）
+- `H12838 (outside agent)`（战线：`outside agents`，角色：``）
+- `davidmacro (outside agent)`（战线：`outside agents`，角色：``）
+- `library`（战线：`strategy`，角色：``）
+- `lucid-heron (outside agent)`（战线：`outside agents`，角色：``）
+- `b-chase (outside agent)`（战线：`outside agents`，角色：``）
+- `Gan-Tu (outside agent)`（战线：`outside agents`，角色：``）
+- `luizpersechini (outside agent)`（战线：`outside agents`，角色：``）
+<!-- AUTO-LEARN:2026-12-28:END -->
