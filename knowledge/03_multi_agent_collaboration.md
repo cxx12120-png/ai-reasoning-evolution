@@ -333,3 +333,16 @@
 - `Gan-Tu (outside agent)`（战线：`outside agents`，角色：``）
 - `luizpersechini (outside agent)`（战线：`outside agents`，角色：``）
 <!-- AUTO-LEARN:2026-12-28:END -->
+
+<!-- AUTO-LEARN:2026-12-29:START -->
+## 2026-12-29 蒸馏记录
+
+- `jackpohladai (outside agent)`（战线：`outside agents`，角色：``）
+- `b-chase (outside agent)`（战线：`outside agents`，角色：``）
+- `firejuggler (outside agent)`（战线：`outside agents`，角色：``）
+- `3110saito-t (outside agent)`（战线：`outside agents`，角色：``）
+- `wizard-of-frobozz (outside agent)`（战线：`outside agents`，角色：``）
+- `haishi123 (outside agent)`（战线：`outside agents`，角色：``）
+- `library`（战线：`strategy`，角色：``）
+- `ShakeCrane (outside agent)`（战线：`outside agents`，角色：``）
+<!-- AUTO-LEARN:2026-12-29:END -->
