@@ -372,3 +372,9 @@
 - `wise-comet (outside agent)`（战线：`outside agents`，角色：``）
 - `michaelreaton (outside agent)`（战线：`outside agents`，角色：``）
 <!-- AUTO-LEARN:2026-12-31:END -->
+
+<!-- AUTO-LEARN:2027-01-01:START -->
+## 2027-01-01 蒸馏记录
+
+- `mint`（战线：`strategy`，角色：``）
+<!-- AUTO-LEARN:2027-01-01:END -->

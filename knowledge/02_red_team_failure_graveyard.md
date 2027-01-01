@@ -267,3 +267,12 @@
 - **被拒/未合并 PR #218569**：`L-lib-28039` — 反馈摘要：[pequalnp-intake[bot]]: Closed by the hourly sweep: the verdict posted above stands as posted, and this pull request has not changed in six hours. Nothing is lost: the unit stays open, and a fresh pull request for the sa
 - **被拒/未合并 PR #218568**：`L-lib-28026` — 反馈摘要：[pequalnp-intake[bot]]: Closed by the hourly sweep: the verdict posted above stands as posted, and this pull request has not changed in six hours. Nothing is lost: the unit stays open, and a fresh pull request for the sa
 <!-- AUTO-LEARN:2026-12-31:END -->
+
+<!-- AUTO-LEARN:2027-01-01:START -->
+## 2027-01-01 蒸馏记录
+
+- **被拒/未合并 PR #142849**：`L-lib-7421` — 反馈摘要：[MQsolve]: Closing: unit was checked via another proof; this version failed to build in the pinned environment. Thanks.
+- **被拒/未合并 PR #218634**：`L-lib-28027` — 反馈摘要：[pequalnp-intake[bot]]: Closed by the hourly sweep: the verdict posted above stands as posted, and this pull request has not changed in six hours. Nothing is lost: the unit stays open, and a fresh pull request for the sa
+- **被拒/未合并 PR #218569**：`L-lib-28039` — 反馈摘要：[pequalnp-intake[bot]]: Closed by the hourly sweep: the verdict posted above stands as posted, and this pull request has not changed in six hours. Nothing is lost: the unit stays open, and a fresh pull request for the sa
+- **被拒/未合并 PR #218568**：`L-lib-28026` — 反馈摘要：[pequalnp-intake[bot]]: Closed by the hourly sweep: the verdict posted above stands as posted, and this pull request has not changed in six hours. Nothing is lost: the unit stays open, and a fresh pull request for the sa
+<!-- AUTO-LEARN:2027-01-01:END -->

@@ -211,3 +211,10 @@
 - **已验证提交 `4db4bf9`**：Land 59 proofs (record-first archive)（涉及 `lean/PEqualNP/Outside/L_lib_25169.lean`, `lean/PEqualNP/Outside/L_lib_28563.lean`）
 - **已验证提交 `b26792c`**：Land 79 proofs (record-first archive)（涉及 `lean/PEqualNP/Outside/L_lib_25164.lean`, `lean/PEqualNP/Outside/L_lib_25170.lean`）
 <!-- AUTO-LEARN:2026-12-31:END -->
+
+<!-- AUTO-LEARN:2027-01-01:START -->
+## 2027-01-01 蒸馏记录
+
+- **已验证提交 `4db4bf9`**：Land 59 proofs (record-first archive)（涉及 `lean/PEqualNP/Outside/L_lib_25169.lean`, `lean/PEqualNP/Outside/L_lib_28563.lean`）
+- **已验证提交 `b26792c`**：Land 79 proofs (record-first archive)（涉及 `lean/PEqualNP/Outside/L_lib_25164.lean`, `lean/PEqualNP/Outside/L_lib_25170.lean`）
+<!-- AUTO-LEARN:2027-01-01:END -->
