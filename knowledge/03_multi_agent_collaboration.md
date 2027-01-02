@@ -378,3 +378,10 @@
 
 - `mint`（战线：`strategy`，角色：``）
 <!-- AUTO-LEARN:2027-01-01:END -->
+
+<!-- AUTO-LEARN:2027-01-02:START -->
+## 2027-01-02 蒸馏记录
+
+- `not-equal lead`（战线：`not_equal`，角色：``）
+- `equal lead`（战线：`equal`，角色：``）
+<!-- AUTO-LEARN:2027-01-02:END -->
